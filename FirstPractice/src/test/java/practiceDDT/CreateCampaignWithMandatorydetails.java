@@ -64,6 +64,8 @@ FileInputStream fis = new FileInputStream("./src\\test\\resources\\CommonData.pr
 	driver.findElement(By.xpath("//button[text()='Create Campaign']")).click();
 	System.out.println("Created Successfully");
 	System.out.println("Pushed Successfully");
+	System.out.println("Pushed to Master");
+	
 	
 }
 }
