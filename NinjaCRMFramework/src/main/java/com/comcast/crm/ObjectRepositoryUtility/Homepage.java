@@ -145,7 +145,7 @@ public class Homepage extends WebDriverUtility {
 	 */
 	public void logOut(WebDriver driver) throws Throwable{
 		moveToElement(driver, getUsericonlogo());
-		Thread.sleep(3000);
+		Thread.sleep(2000);
 		logoutbtn.click();
 	}
 }

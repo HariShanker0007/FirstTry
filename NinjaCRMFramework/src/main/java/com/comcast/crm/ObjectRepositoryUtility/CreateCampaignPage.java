@@ -91,7 +91,7 @@ public class CreateCampaignPage {
 	}
 	
 	public String createCampaignWithMandatoryDetails(String Campaignname,String targetSize) throws Throwable {
-		//createCampaignbutton.click();
+		createCampaignbutton.click();
 		nametf.sendKeys(Campaignname);
 		sizetf.clear();
 		sizetf.sendKeys(targetSize);

@@ -32,7 +32,7 @@ public class BaseClass {
 		System.out.println("DataBase Connection is Set");
 	}
 
-	//@Parameters("Browser")
+	@Parameters("Browser")
 	@BeforeClass(groups = { "smoke", "regression" })
 	public void ConfigBC() throws Throwable {
 		

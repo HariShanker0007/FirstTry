@@ -5,8 +5,8 @@
     <classes>
       <class name="com.comcast.crm.CampaignsTest.CreateCampaignTest">
         <methods>
-          <include name="CreateCampaignTest"/>
           <include name="ConfigAM"/>
+          <include name="createCampaign"/>
           <include name="ConfigAC"/>
           <include name="ConfigAS"/>
           <include name="ConfigBM"/>
